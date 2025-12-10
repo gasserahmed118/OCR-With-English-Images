@@ -18,6 +18,7 @@ Pytesseract is a Python wrapper for Google’s Tesseract OCR engine, one of the 
 4. Split results into lines
 5. Display text for each image
 
+
 EasyOCR is a deep-learning based OCR library uses as a deep learning detection and recognition model
 ⭐ Key Features : Very high accuracy for many languages , Can detect text in complex real-world scenarios , Supports 80+ languages , Provides bounding boxes + confidence scores , Uses PyTorch backend , Slower than Tesseract but more accurate
 
